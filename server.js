@@ -79,7 +79,6 @@ async function connectToWhatsApp() {
     });
 }
 
-// Endpoint untuk Laravel
 app.post('/api/send-otp', async (req, res) => {
     const { phone, message } = req.body;
 
