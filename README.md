@@ -27,7 +27,7 @@
 
 **KampSewa WhatsApp Gateway** (`marketplace-kampsewa-wa-gateway`) adalah layanan HTTP API mandiri (*microservice*) berbasis **Node.js** yang menjembatani pengiriman pesan WhatsApp untuk ekosistem **Marketplace KampSewa** menggunakan pustaka multi-device **`@whiskeysockets/baileys`**.
 
-Layanan ini berjalan ringan di port lokal `3000` dengan endpoint utama `POST /api/send-otp` yang digunakan oleh backend Laravel (**[`marketplace-kampsewa-web`](https://github.com/dersterngreifer/marketplace-kampsewa-web)**) untuk mengirimkan kode verifikasi **OTP (Lupa Password & Keamanan Akun)** baik untuk pengguna situs web, administrator, maupun klien aplikasi mobile (**[`marketplace-kampsewa-app`](https://github.com/dersterngreifer/marketplace-kampsewa-app)**).
+Layanan ini berjalan ringan di port lokal `3000` dengan endpoint utama `POST /api/send-otp` yang digunakan oleh backend Laravel (**[`marketplace-kampsewa-web`](https://github.com/gungzzlee/marketplace-kampsewa-web)**) untuk mengirimkan kode verifikasi **OTP (Lupa Password & Keamanan Akun)** baik untuk pengguna situs web, administrator, maupun klien aplikasi mobile (**[`marketplace-kampsewa-app`](https://github.com/gungzzlee/marketplace-kampsewa-app)**).
 
 ---
 
@@ -35,9 +35,9 @@ Layanan ini berjalan ringan di port lokal `3000` dengan endpoint utama `POST /ap
 
 | Repositori | Peran | Teknologi Utama |
 |---|---|---|
-| 💬 [`marketplace-kampsewa-wa-gateway`](https://github.com/dersterngreifer/marketplace-kampsewa-wa-gateway) | **Gateway Pengiriman OTP WhatsApp** *(repo ini)* | Node.js, Express 5, Baileys, Boom, Pino |
-| 🌐 [`marketplace-kampsewa-web`](https://github.com/dersterngreifer/marketplace-kampsewa-web) | **Landing Page, Portal Mitra, Admin Panel & REST API** | Laravel 10, Blade, Sanctum, Reverb, Midtrans, Roboflow |
-| 📱 [`marketplace-kampsewa-app`](https://github.com/dersterngreifer/marketplace-kampsewa-app) | **Aplikasi Mobile Penyewa & Mitra (Android / iOS)** | Flutter, Dart, GetX, Dio, SQLite (`sqflite`) |
+| 💬 [`marketplace-kampsewa-wa-gateway`](https://github.com/gungzzlee/marketplace-kampsewa-wa-gateway) | **Gateway Pengiriman OTP WhatsApp** *(repo ini)* | Node.js, Express 5, Baileys, Boom, Pino |
+| 🌐 [`marketplace-kampsewa-web`](https://github.com/gungzzlee/marketplace-kampsewa-web) | **Landing Page, Portal Mitra, Admin Panel & REST API** | Laravel 10, Blade, Sanctum, Reverb, Midtrans, Roboflow |
+| 📱 [`marketplace-kampsewa-app`](https://github.com/gungzzlee/marketplace-kampsewa-app) | **Aplikasi Mobile Penyewa & Mitra (Android / iOS)** | Flutter, Dart, GetX, Dio, SQLite (`sqflite`) |
 
 ---
 
@@ -231,7 +231,7 @@ $response = Http::timeout(10)->post('http://localhost:3000/api/send-otp', [
 
 1. **Clone repositori:**
    ```bash
-   git clone https://github.com/dersterngreifer/marketplace-kampsewa-wa-gateway.git
+   git clone https://github.com/gungzzlee/marketplace-kampsewa-wa-gateway.git
    cd marketplace-kampsewa-wa-gateway
    ```
 
@@ -312,8 +312,8 @@ Untuk mempercantik halaman repositori di GitHub:
 
 ## 📄 Lisensi & Atribusi
 
-Proyek ini merupakan bagian dari ekosistem **Marketplace KampSewa** yang dikembangkan oleh **[Agung Kurniawan](https://github.com/dersterngreifer)** bersama **@ABBMA TEAM** untuk keperluan pembelajaran dan portofolio non-komersial.
+Proyek ini merupakan bagian dari ekosistem **Marketplace KampSewa** yang dikembangkan oleh **[Agung Kurniawan](https://github.com/gungzzlee)** bersama **@ABBMA TEAM** untuk keperluan pembelajaran dan portofolio non-komersial.
 
 <p align="center">
-  <sub>Dibuat dengan ❤️ oleh <a href="https://github.com/dersterngreifer">Agung Kurniawan</a> &amp; <strong>@ABBMA TEAM</strong> untuk ekosistem Marketplace KampSewa 🏕️</sub>
+  <sub>Dibuat dengan ❤️ oleh <a href="https://github.com/gungzzlee">Agung Kurniawan</a> &amp; <strong>@ABBMA TEAM</strong> untuk ekosistem Marketplace KampSewa 🏕️</sub>
 </p>
